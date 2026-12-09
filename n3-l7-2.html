@@ -5,7 +5,7 @@
   Autor: José M. Fernández, ABE/ASE Math Master Teacher, Harry S. Truman College — City Colleges of Chicago
   Licencia: Creative Commons CC BY-NC-SA 4.0
   https://creativecommons.org/licenses/by-nc-sa/4.0/
-  Anclas internas: #cinco-valores · #construir · #iqr · #atipicos · #comparar
+  Anclas internas: #cinco-valores · #iqr · #construir · #atipicos · #comparar
 -->
 <html lang="es">
 <head>
@@ -226,6 +226,7 @@
   .dato.med{background:var(--tema);border-color:var(--tema-d);color:#fff;}
   .dato.q{background:#fff8e1;border-color:#f9a825;color:#5c3900;}
   .dato.baja{border-color:#90caf9;} .dato.alta{border-color:#a5d6a7;}
+  .dato.q1{background:#bbdefb;border-color:#1565c0;} .dato.q3{background:#c8e6c9;border-color:#2e7d32;}
   .dato.atip{background:#ffebee;border-color:#b71c1c;color:#b71c1c;}
   .tabla-frec input{width:70px;padding:6px 8px;font-size:16px;border:2px solid #767676;border-radius:7px;font-family:inherit;}
   .tabla-frec td.bien input{border-color:var(--ok);background:var(--ok-bg);} .tabla-frec td.mal input{border-color:var(--mal);background:var(--mal-bg);}
@@ -245,8 +246,8 @@
     <h2 id="titulo-indice">Contenido de esta página</h2>
     <ol>
       <li><a href="#cinco-valores">Los cinco valores clave</a></li>
-      <li><a href="#construir">Construir el diagrama</a></li>
       <li><a href="#iqr">El rango intercuartílico</a></li>
+      <li><a href="#construir">Construir el diagrama</a></li>
       <li><a href="#atipicos">Valores atípicos</a></li>
       <li><a href="#comparar">Interpretar y comparar</a></li>
     </ol>
@@ -301,46 +302,10 @@
     </div>
   </details>
 
-  <!-- ============ MÓDULO 2 · #construir ============ -->
-  <details class="modulo" id="construir">
-    <summary>
-      <span class="num" aria-hidden="true">2</span>
-      <h2>Construir el diagrama</h2>
-      <span class="chev" aria-hidden="true">›</span>
-    </summary>
-    <div class="cuerpo">
-      <p>Con los cinco valores se dibuja la caja: va de Q1 a Q3, con una raya en la mediana, y los bigotes llegan hasta el
-      mínimo y el máximo. Escribe o cambia los cinco valores y mira cómo se forma.</p>
-      <div class="panel">
-        <div class="campos">
-          <div class="campo"><label for="cd-0">Mínimo</label><input type="text" class="corto" id="cd-0" value="5"></div>
-          <div class="campo"><label for="cd-1">Q1</label><input type="text" class="corto" id="cd-1" value="25"></div>
-          <div class="campo"><label for="cd-2">Mediana</label><input type="text" class="corto" id="cd-2" value="40"></div>
-          <div class="campo"><label for="cd-3">Q3</label><input type="text" class="corto" id="cd-3" value="55"></div>
-          <div class="campo"><label for="cd-4">Máximo</label><input type="text" class="corto" id="cd-4" value="80"></div>
-        </div>
-      </div>
-      <div class="caja-aviso" id="cd-aviso" role="alert"></div>
-      <div id="cd-svg"></div>
-      <div class="salida" id="cd-salida" aria-live="polite"></div>
-
-      <h3>Practica: lee el diagrama</h3>
-      <div class="practica" id="p2">
-        <div class="enun" id="p2-enun"></div>
-        <div class="opciones" id="p2-opciones"></div>
-        <div class="fb" id="p2-fb" role="status"></div>
-        <div class="fila-btn"><button type="button" class="btn" id="p2-nuevo">Otro ejercicio</button></div>
-        <p class="marcador" id="p2-marcador">Aciertos: 0 de 0</p>
-      </div>
-
-      <a class="volver" href="#titulo-indice">↑ Volver al contenido</a>
-    </div>
-  </details>
-
-  <!-- ============ MÓDULO 3 · #iqr ============ -->
+  <!-- ============ MÓDULO 2 · #iqr ============ -->
   <details class="modulo" id="iqr">
     <summary>
-      <span class="num" aria-hidden="true">3</span>
+      <span class="num" aria-hidden="true">2</span>
       <h2>El rango intercuartílico</h2>
       <span class="chev" aria-hidden="true">›</span>
     </summary>
@@ -367,6 +332,42 @@
         <div class="fb" id="p3-fb" role="status"></div>
         <div class="fila-btn"><button type="button" class="btn" id="p3-nuevo">Otro ejercicio</button></div>
         <p class="marcador" id="p3-marcador">Aciertos: 0 de 0</p>
+      </div>
+
+      <a class="volver" href="#titulo-indice">↑ Volver al contenido</a>
+    </div>
+  </details>
+
+  <!-- ============ MÓDULO 3 · #construir ============ -->
+  <details class="modulo" id="construir">
+    <summary>
+      <span class="num" aria-hidden="true">3</span>
+      <h2>Construir el diagrama</h2>
+      <span class="chev" aria-hidden="true">›</span>
+    </summary>
+    <div class="cuerpo">
+      <p>Con los cinco valores se dibuja la caja: va de Q1 a Q3, con una raya en la mediana, y los bigotes llegan hasta el
+      mínimo y el máximo. Escribe o cambia los cinco valores y mira cómo se forma.</p>
+      <div class="panel">
+        <div class="campos">
+          <div class="campo"><label for="cd-0">Mínimo</label><input type="text" class="corto" id="cd-0" value="5"></div>
+          <div class="campo"><label for="cd-1">Q1</label><input type="text" class="corto" id="cd-1" value="25"></div>
+          <div class="campo"><label for="cd-2">Mediana</label><input type="text" class="corto" id="cd-2" value="40"></div>
+          <div class="campo"><label for="cd-3">Q3</label><input type="text" class="corto" id="cd-3" value="55"></div>
+          <div class="campo"><label for="cd-4">Máximo</label><input type="text" class="corto" id="cd-4" value="80"></div>
+        </div>
+      </div>
+      <div class="caja-aviso" id="cd-aviso" role="alert"></div>
+      <div id="cd-svg"></div>
+      <div class="salida" id="cd-salida" aria-live="polite"></div>
+
+      <h3>Practica: lee el diagrama</h3>
+      <div class="practica" id="p2">
+        <div class="enun" id="p2-enun"></div>
+        <div class="opciones" id="p2-opciones"></div>
+        <div class="fb" id="p2-fb" role="status"></div>
+        <div class="fila-btn"><button type="button" class="btn" id="p2-nuevo">Otro ejercicio</button></div>
+        <p class="marcador" id="p2-marcador">Aciertos: 0 de 0</p>
       </div>
 
       <a class="volver" href="#titulo-indice">↑ Volver al contenido</a>
@@ -914,13 +915,13 @@ function cajaSVG(grupos, voz, opc){
   var lo = Infinity, hi = -Infinity;
   grupos.forEach(function(g){ lo = Math.min(lo, g.c.min); hi = Math.max(hi, g.c.max); });
   if (opc.lo !== undefined){ lo = Math.min(lo, opc.lo); hi = Math.max(hi, opc.hi); }
-  var E = escalaBonita(lo, hi), W = 640, x0 = opc.x0 || (grupos.length > 1 ? 90 : 40), x1 = opc.x1 || W - 30, alto = 70, H = grupos.length * alto + 60;
+  var E = escalaBonita(lo, hi), W = 640, x0 = opc.x0 || (grupos.length > 1 ? 90 : 40), x1 = opc.x1 || W - 30, alto = 70, sup = opc.rotulos ? 40 : 0, H = grupos.length * alto + 60 + sup;
   function X(v){ return x0 + (v - E.lo) * (x1 - x0) / (E.hi - E.lo); }
   var s = '<svg class="figura" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + voz + '">', yEje = H - 34;
   s += linea([x0, yEje], [x1, yEje], "#424242", 2);
   for (var v = E.lo; v <= E.hi + 1e-9; v += E.paso){ s += linea([X(v), yEje - 6], [X(v), yEje + 6], "#424242", 2) + texto([X(v), yEje + 22], nv(v), 18, "#222", 400); }
   grupos.forEach(function(g, i){
-    var y = 30 + i*alto, c = g.c, col = g.color || "#37474f", bmin = g.bigMin !== undefined ? g.bigMin : c.min, bmax = g.bigMax !== undefined ? g.bigMax : c.max;
+    var y = 30 + sup + i*alto, c = g.c, col = g.color || "#37474f", bmin = g.bigMin !== undefined ? g.bigMin : c.min, bmax = g.bigMax !== undefined ? g.bigMax : c.max;
     if (grupos.length > 1) s += texto([x0 - 14, y + 2], g.nombre, 22, col, 700, "end");
     s += linea([X(bmin), y], [X(c.q1), y], col, 3) + linea([X(c.q3), y], [X(bmax), y], col, 3);
     s += linea([X(bmin), y - 12], [X(bmin), y + 12], col, 3) + linea([X(bmax), y - 12], [X(bmax), y + 12], col, 3);
@@ -974,6 +975,10 @@ function pasosCinco(d){
   pasos.push((n % 2 ? "Hay " + n + " datos (impar): la mediana es el dato central, el que ocupa el lugar " + (m + 1) + ". Mediana = " + nv(c.med) + "."
                     : "Hay " + n + " datos (par): la mediana es el promedio de los dos centrales, (" + nv(o[m-1]) + " + " + nv(o[m]) + ") ÷ 2 = " + nv(c.med) + ".") + chips(o, cm));
   var cq = o.map(function(v, i){ return i < h[0].length ? "baja" : (i >= n - h[1].length ? "alta" : "med"); });
+  /* Q1 y Q3 se destacan: fondo claro del color de su mitad */
+  function centros(L, ini){ return L % 2 ? [ini + (L - 1) / 2] : [ini + L / 2 - 1, ini + L / 2]; }
+  centros(h[0].length, 0).forEach(function(i){ cq[i] += " q1"; });
+  centros(h[1].length, n - h[1].length).forEach(function(i){ cq[i] += " q3"; });
   pasos.push("Q1 es la mediana de la mitad de abajo (" + lista(h[0]) + "): Q1 = " + nv(c.q1) + ". Q3 es la mediana de la mitad de arriba (" + lista(h[1]) + "): Q3 = " + nv(c.q3) + "." + chips(o, cq));
   pasos.push('<span class="veredicto">Los cinco valores: mínimo ' + nv(c.min) + ', Q1 = ' + nv(c.q1) + ', mediana = ' + nv(c.med) + ', Q3 = ' + nv(c.q3) + ', máximo ' + nv(c.max) + '.</span>' +
              cajaSVG([{ c: c }], "Diagrama de caja: mínimo " + nv(c.min) + ", Q1 " + nv(c.q1) + ", mediana " + nv(c.med) + ", Q3 " + nv(c.q3) + ", máximo " + nv(c.max), { rotulos: true }));
@@ -982,7 +987,7 @@ function pasosCinco(d){
 var CV_COLA = [[12, 7, 3, 15, 9, 20, 11], [25, 40, 10, 55, 30, 45, 20, 35]];
 function nuevoCV(){ var d = CV_COLA.length ? CV_COLA.shift() : datosAzar(aleatorio(7,12), 5, 60); $("cv-datos").textContent = lista(d); CVS.carga(pasosCinco(d)); }
 function genCinco(){
-  var d = datosAzar(aleatorio(7,12), 1, 50), c = cinco(d), cual = elige(["la mediana", "Q1", "Q3", "el rango", "el IQR", "el mínimo", "el máximo"]);
+  var d = datosAzar(aleatorio(7,12), 1, 50), c = cinco(d), cual = elige(["la mediana", "Q1", "Q3", "el rango", "el mínimo", "el máximo"]);
   var res = { "la mediana": c.med, "Q1": c.q1, "Q3": c.q3, "el rango": c.max - c.min, "el IQR": c.q3 - c.q1, "el mínimo": c.min, "el máximo": c.max }[cual];
   var pistas = [];
   if (cual === "la mediana") pistas.push({ v: mediana(d), msg: "Primero hay que ordenar los datos de menor a mayor." });
